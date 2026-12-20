@@ -123,7 +123,7 @@ ul[role="list"] { list-style: none; padding: 0; }
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
   min-height: 3rem; padding: 0.75rem 1.375rem;
   border: 2px solid transparent; border-radius: 999px;
-  font-weight: 600; font-size: 1rem; line-height: 1.2; text-decoration: none; cursor: pointer;
+  font-weight: 600; font-size: 1rem; line-height: 1.2; text-decoration: none; cursor: pointer; white-space: nowrap;
   transition: background-color .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
 }
 .btn:active { transform: translateY(1px); }
@@ -148,7 +148,8 @@ ul[role="list"] { list-style: none; padding: 0; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header-h); }
 .brand { display: inline-flex; align-items: center; gap: 0.625rem; text-decoration: none; color: var(--c-navy); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; }
 .brand:hover { color: var(--c-navy); }
-.brand img { width: auto; height: 2.25rem; }
+.brand img { width: auto; height: 2.25rem; flex: none; }
+.brand { flex: none; }
 .site-footer .brand-dark, .site-footer .brand-dark:hover { color: var(--c-white); text-decoration: none; }
 
 .nav-toggle {
@@ -168,7 +169,7 @@ ul[role="list"] { list-style: none; padding: 0; }
 .site-nav a:not(.btn):hover { color: var(--c-primary); background: var(--c-tint); }
 .site-nav a[aria-current="page"] { color: var(--c-primary); }
 .nav-cta { display: flex; flex-direction: column; gap: 0.75rem; padding-top: 1rem; margin-top: 0.75rem; border-top: 1px solid var(--c-border); }
-.site-nav .nav-phone { white-space: nowrap; display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--c-navy); text-decoration: none; }
+.site-nav a.nav-phone { white-space: nowrap; display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--c-navy); text-decoration: none; }
 
 /* Mobile menu: collapsed only when JS is available (progressive enhancement) */
 .site-nav { width: 100%; padding-bottom: 1rem; }
@@ -177,7 +178,7 @@ ul[role="list"] { list-style: none; padding: 0; }
 .js .site-nav { display: none; }
 .js .site-nav.is-open { display: block; }
 
-@media (min-width: 64rem) {
+@media (min-width: 72rem) {
   .header-inner { flex-wrap: nowrap; }
   .nav-toggle { display: none; }
   .site-nav, .js .site-nav { display: flex; align-items: center; width: auto; padding: 0; gap: 1.5rem; }
