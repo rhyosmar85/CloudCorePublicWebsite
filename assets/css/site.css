@@ -384,3 +384,32 @@ ul[role="list"] { list-style: none; padding: 0; }
 .error-page h1 { font-size: var(--fs-h1); color: var(--c-navy); }
 .error-page p { margin-top: 1rem; color: var(--c-muted); font-size: var(--fs-lg); }
 .error-page .hero-actions { justify-content: center; }
+
+/* ---------- Industry landing pages ---------- */
+.hero-compact { padding-block: clamp(3rem, 2rem + 4vw, 5.5rem); }
+.hero-compact h1 { max-width: 48rem; }
+.breadcrumbs { margin-bottom: 1.5rem; font-size: var(--fs-sm); }
+.breadcrumbs ol { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.breadcrumbs li { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--c-on-dark); }
+.breadcrumbs li + li::before { content: "/"; color: var(--c-on-dark-link); }
+.breadcrumbs a { color: var(--c-on-dark-link); }
+.breadcrumbs a:hover { color: var(--c-white); }
+
+.text-link { display: inline-flex; align-items: center; gap: 0.375rem; font-weight: 600; text-decoration: none; }
+.text-link:hover { text-decoration: underline; }
+.feature-card .text-link { margin-top: 1.5rem; }
+.values > p { margin-top: 1.5rem; }
+
+.faq { display: grid; gap: 0.75rem; }
+.faq-item { border: 1px solid var(--c-border); border-radius: var(--radius-sm); background: var(--c-white); }
+.faq-item summary {
+  cursor: pointer; list-style: none; padding: 1.125rem 3rem 1.125rem 1.25rem; position: relative;
+  font-weight: 600; color: var(--c-navy);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+"; position: absolute; right: 1.25rem; top: 50%; transform: translateY(-50%);
+  font-size: 1.5rem; font-weight: 400; color: var(--c-primary); line-height: 1;
+}
+.faq-item[open] summary::after { content: "−"; }
+.faq-item p { padding: 0 1.25rem 1.25rem; color: var(--c-muted); }

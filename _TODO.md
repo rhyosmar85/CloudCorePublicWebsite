@@ -55,4 +55,22 @@ Light grammar/punctuation fixes were applied inside the testimonial quotes
 - GitHub Pages: confirm **Enforce HTTPS** is enabled for cloudcoreusa.com (couldn't check from here).
 - GitHub Pages can't send security headers (CSP, HSTS, X-Frame-Options). For a security-focused MSP,
   consider Azure Static Web Apps or Cloudflare in front later.
-- After go-live: submit `https://cloudcoreusa.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+
+## SEO — off-site steps only you can do (highest impact first)
+
+1. **Google Business Profile** — create/claim it for CloudCore with the same name, phone (786-354-2136) and
+   website. For a local MSP this matters more than anything on the site. Ask happy clients for Google reviews.
+2. **Google Search Console** — add a *Domain* property for `cloudcoreusa.com` (verify with a DNS TXT record),
+   then submit `https://cloudcoreusa.com/sitemap.xml`. Do the same in **Bing Webmaster Tools** (it can import from GSC).
+3. **NAP consistency** — use the exact same Name, Address, Phone everywhere (GBP, LinkedIn, Yelp, BBB, Clutch,
+   Apple Business Connect). Once the address is confirmed, add it to the JSON-LD `address` field.
+4. **Update old listings** that still say **Connexial** to CloudCore, and link them to cloudcoreusa.com.
+5. **Social profiles** — send the URLs; they'll be added to the footer and to JSON-LD `sameAs`.
+6. **Law-firm testimonial** — the law-firm page has none. One genuine quote (with permission) would help it convert.
+7. **Spanish version** — a large share of Miami searches are in Spanish. A `/es/` version with `hreflang`
+   tags is the next-biggest content opportunity.
+
+On-site SEO already in place: unique titles/descriptions, canonical URLs, Open Graph/Twitter cards,
+JSON-LD (WebSite, ProfessionalService + service catalog, Service, BreadcrumbList, FAQPage),
+industry landing pages for medical offices and law firms, sitemap.xml, robots.txt, llms.txt, fast pages (~75 KB compressed home page).
+Note: Google currently shows FAQ rich results only for a narrow set of sites; the FAQ markup still helps other search and AI engines.

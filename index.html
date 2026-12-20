@@ -30,21 +30,120 @@
   <script src="/assets/js/site.js" defer></script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "CloudCore",
-    "url": "https://cloudcoreusa.com/",
-    "logo": "https://cloudcoreusa.com/assets/img/icon-512.png",
-    "image": "https://cloudcoreusa.com/assets/img/og-image.jpg",
-    "description": "Managed IT support, cybersecurity and backup for medical offices, law firms and small businesses in Miami and South Florida.",
-    "telephone": "+1-786-354-2136",
-    "email": "support@cloudcoreusa.com",
-    "areaServed": [
-      { "@type": "City", "name": "Miami" },
-      { "@type": "AdministrativeArea", "name": "South Florida" }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cloudcoreusa.com/#website",
+      "url": "https://cloudcoreusa.com/",
+      "name": "CloudCore",
+      "publisher": {
+        "@id": "https://cloudcoreusa.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://cloudcoreusa.com/#organization",
+      "name": "CloudCore",
+      "url": "https://cloudcoreusa.com/",
+      "logo": "https://cloudcoreusa.com/assets/img/icon-512.png",
+      "image": "https://cloudcoreusa.com/assets/img/og-image.jpg",
+      "description": "Managed IT support, cybersecurity and backup for medical offices, law firms and small businesses in Miami and South Florida.",
+      "telephone": "+1-786-354-2136",
+      "email": "support@cloudcoreusa.com",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Miami"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "South Florida"
+        }
+      ],
+      "knowsAbout": [
+        "Managed IT services",
+        "Cybersecurity",
+        "Backup and disaster recovery",
+        "Microsoft 365",
+        "Google Workspace",
+        "Network infrastructure",
+        "Mobile device management"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Managed IT services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Help desk support"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Workstation management"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Servers and cloud"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Network and cabling"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Email and collaboration"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Phones and mobile devices"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cybersecurity"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Backup and disaster recovery"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Proactive maintenance"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
   </script>
 </head>
 
@@ -90,7 +189,7 @@
       <div class="container hero-grid">
         <div>
           <p class="eyebrow">Managed IT for Miami &amp; South Florida</p>
-          <h1 id="hero-title">IT support and security that keeps your practice <span>running</span></h1>
+          <h1 id="hero-title">Managed IT and security that keeps your practice <span>running</span></h1>
           <p class="hero-lead">CloudCore works as your outsourced IT department for medical offices, law firms and growing businesses — proactive support, cybersecurity and backups, without the cost of building an in-house team.</p>
           <div class="hero-actions">
             <!-- TODO(owner): confirm whether the assessment is free before adding "free" here. -->
@@ -142,7 +241,7 @@
         <div class="section-head center">
           <p class="eyebrow">Services</p>
           <h2 id="services-title">Everything your IT department would do — without the overhead</h2>
-          <p>Cloud and on-premise services, managed by one team that knows your environment.</p>
+          <p>Managed IT services for Miami and South Florida businesses — cloud and on-premise, handled by one team that knows your environment.</p>
         </div>
 
         <ul class="grid grid-3" role="list">
@@ -215,6 +314,7 @@
               <li><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"></use></svg>Backups designed for fast recovery</li>
               <li><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"></use></svg>Email protection against phishing</li>
             </ul>
+            <a class="text-link" href="/it-support-medical-offices/">IT support for medical offices <svg class="icon icon-sm" aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow-right"></use></svg></a>
           </article>
           <article class="card feature-card">
             <div class="icon-tile"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-scale"></use></svg></div>
@@ -225,6 +325,7 @@
               <li><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"></use></svg>Reliable remote access between offices</li>
               <li><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-check"></use></svg>Responsive help desk for busy attorneys and staff</li>
             </ul>
+            <a class="text-link" href="/it-support-law-firms/">IT support for law firms <svg class="icon icon-sm" aria-hidden="true"><use href="/assets/img/icons.svg#i-arrow-right"></use></svg></a>
           </article>
         </div>
 
@@ -498,6 +599,8 @@
           <ul>
             <li><a href="#services">Services</a></li>
             <li><a href="#industries">Industries</a></li>
+            <li><a href="/it-support-medical-offices/">IT for medical offices</a></li>
+            <li><a href="/it-support-law-firms/">IT for law firms</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
