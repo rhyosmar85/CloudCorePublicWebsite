@@ -6,6 +6,7 @@
 
 - [Home](https://cloudcoreusa.com/): Services, industries served, onboarding process, client testimonials and contact form.
 - [IT support for medical offices](https://cloudcoreusa.com/it-support-medical-offices/): Managed IT, security and backup for doctors' offices, medical practices, and pharmaceutical and research companies.
+- [Remote support](https://cloudcoreusa.com/support/): How CloudCore clients start a remote session with MSP360 Connect Quick Support.
 - [IT support for law firms](https://cloudcoreusa.com/it-support-law-firms/): Managed IT and cybersecurity for solo practitioners through multi-location law firms.
 
 ## Services

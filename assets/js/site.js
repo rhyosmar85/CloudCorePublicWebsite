@@ -27,7 +27,7 @@
         toggle.focus();
       }
     });
-    window.matchMedia("(min-width: 72rem)").addEventListener("change", function () { setOpen(false); });
+    window.matchMedia("(min-width: 75rem)").addEventListener("change", function () { setOpen(false); });
   }
 
   /* ---- Current year ---- */
