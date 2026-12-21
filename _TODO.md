@@ -8,7 +8,7 @@ Nothing here was invented; placeholders are marked `TODO` in the HTML
 
 | # | Item | Where |
 |---|------|-------|
-| 1 | **Web3Forms access key.** Create a free account at web3forms.com with the inbox that should receive leads, then replace `TODO_WEB3FORMS_ACCESS_KEY`. Until then the form shows "not connected yet" and points people to phone/email. | `index.html` (contact form) |
+| 1 | ~~Web3Forms access key~~ — done. Send a test submission from the live site and confirm it arrives. Consider enabling Web3Forms' own spam filtering/captcha in its dashboard if spam gets through. | `index.html` (contact form) |
 | 2 | **Legal entity name** (e.g. "CloudCore USA LLC"?). | Privacy, Terms, footer © line |
 | 3 | **Mailing address** for the legal pages. | Privacy, Terms |
 | 4 | **Effective dates** for Privacy Policy and Terms. | Privacy, Terms |
