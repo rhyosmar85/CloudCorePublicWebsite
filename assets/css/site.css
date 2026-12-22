@@ -438,11 +438,30 @@ ul[role="list"] { list-style: none; padding: 0; }
 .support-help p { margin-top: 0.5rem; color: var(--c-muted); }
 .support-help .hero-actions { justify-content: center; margin-top: 1.25rem; }
 
-/* ---------- Certifications ---------- */
-.certs { margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid var(--c-tint-2); }
-.certs h3 { font-size: var(--fs-sm); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--c-navy); }
-.cert-list { list-style: none; padding: 0; margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.cert-list li {
-  padding: 0.375rem 0.75rem; border-radius: 999px; background: var(--c-white); border: 1px solid #C4B5FD;
-  color: var(--c-primary-dark); font-size: var(--fs-xs); font-weight: 600;
+
+/* ---------- Cloud section ---------- */
+.cloud-section {
+  color: var(--c-white);
+  background:
+    radial-gradient(50rem 25rem at 100% 0%, rgb(139 92 246 / 0.3), transparent 60%),
+    var(--c-navy);
 }
+.cloud-grid { display: grid; gap: 3rem; align-items: center; }
+@media (min-width: 64rem) { .cloud-grid { grid-template-columns: 0.95fr 1.05fr; gap: 4rem; } }
+.cloud-section .eyebrow { color: var(--c-accent-light); }
+.cloud-copy h2 { font-size: var(--fs-h2); }
+.cloud-copy > p { margin-top: 1.25rem; color: var(--c-on-dark); font-size: var(--fs-lg); }
+.platform-list { list-style: none; padding: 0; margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.625rem; }
+.platform-list li {
+  padding: 0.5rem 1rem; border-radius: 999px; font-size: var(--fs-sm); font-weight: 600;
+  color: var(--c-white); background: rgb(255 255 255 / 0.08); border: 1px solid rgb(255 255 255 / 0.22);
+}
+.cloud-cards { list-style: none; padding: 0; display: grid; gap: 1rem; }
+@media (min-width: 40rem) { .cloud-cards { grid-template-columns: 1fr 1fr; } }
+.cloud-cards li {
+  display: grid; align-content: start; gap: 1rem; padding: 1.5rem; border-radius: var(--radius);
+  background: rgb(255 255 255 / 0.06); border: 1px solid rgb(255 255 255 / 0.14);
+}
+.cloud-cards .icon-tile { background: rgb(139 92 246 / 0.25); color: var(--c-accent-light); }
+.cloud-cards h3 { font-size: 1.125rem; }
+.cloud-cards p { margin-top: 0.375rem; color: var(--c-on-dark); font-size: var(--fs-sm); }
