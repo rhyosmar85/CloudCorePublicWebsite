@@ -28,7 +28,10 @@ These were on the old site and are **not** on the new one. Confirm any you can b
 - "Exceptional Service. Less Disruption. **100% Guaranteed.**"
 - "certified by Microsoft, VMware, Dell, EMC, HP, IBM Lenovo, Citrix, Cisco"
   - *Added back (owner-confirmed):* team includes certified solutions architects across AWS, Microsoft Azure and Google Cloud.
-    Keep these current (they expire) and consider listing exact certification names or verifiable Credly badge links on the About section.
+    Microsoft certifications listed on the About section (7 current, verified from certificates on 2026-12-22).
+    Left off because expired: Azure Security Engineer Associate (2023-09-30), DevOps Engineer Expert (2022-03-15).
+    **Renew Azure AI Engineer Associate before 2027-02-24** (free online renewal opens 180 days before expiry) or remove it from the site.
+    Still to add: AWS and Google Cloud certifications (owner to provide), and a Microsoft Learn transcript link for verification.
 - "help desk available 24x7x365" / "24/7 Online Support"
 - "restore … entire environments **in minutes**"
 - "security patches and updates **weekly**" (now "on a regular schedule")
