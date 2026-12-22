@@ -206,7 +206,7 @@ ul[role="list"] { list-style: none; padding: 0; }
 .hero-lead { margin-top: 1.25rem; font-size: var(--fs-lg); color: var(--c-on-dark); max-width: 38rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 .hero-points { display: grid; gap: 0.75rem; margin-top: 2.5rem; padding: 0; list-style: none; }
-@media (min-width: 40rem) { .hero-points { grid-template-columns: repeat(3, auto); justify-content: start; gap: 1.5rem; } }
+@media (min-width: 40rem) { .hero-points { grid-template-columns: repeat(2, auto); justify-content: start; gap: 0.875rem 2rem; } }
 .hero-points li { display: flex; align-items: center; gap: 0.5rem; font-size: var(--fs-sm); color: var(--c-on-dark); }
 .hero-points .icon { color: var(--c-accent-light); width: 1.25rem; height: 1.25rem; }
 

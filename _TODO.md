@@ -27,6 +27,8 @@ These were on the old site and are **not** on the new one. Confirm any you can b
 - "award-winning Miami IT Support Company"
 - "Exceptional Service. Less Disruption. **100% Guaranteed.**"
 - "certified by Microsoft, VMware, Dell, EMC, HP, IBM Lenovo, Citrix, Cisco"
+  - *Added back (owner-confirmed):* team includes certified solutions architects across AWS, Microsoft Azure and Google Cloud.
+    Keep these current (they expire) and consider listing exact certification names or verifiable Credly badge links on the About section.
 - "help desk available 24x7x365" / "24/7 Online Support"
 - "restore … entire environments **in minutes**"
 - "security patches and updates **weekly**" (now "on a regular schedule")
@@ -41,7 +43,7 @@ Light grammar/punctuation fixes were applied inside the testimonial quotes
 
 - Business hours (contact section).
 - Street address, if you want it public — strengthens local SEO and lets us add it to the JSON-LD `address` field.
-- Founding year, team size, real certifications held by staff (About section).
+- Founding year and team size (About section). Optional: exact cloud certification names / Credly badge links.
 - Whether to say "formerly Connexial" (helps returning clients and search continuity).
 - Social profile URLs (footer). Icons were removed rather than linking to `#`.
 - An SVG version of the logo (current mark is cropped from the PNG). The cyan logo

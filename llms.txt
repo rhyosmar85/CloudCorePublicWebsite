@@ -1,6 +1,6 @@
 # CloudCore
 
-> CloudCore is a managed IT services provider (MSP) serving Miami and South Florida. It provides managed IT support, cybersecurity and backup for medical offices, law firms and small and growing businesses. Phone: 786-354-2136. Email: support@cloudcoreusa.com.
+> CloudCore is a managed IT services provider (MSP) serving Miami and South Florida. It provides managed IT support, cybersecurity and backup for medical offices, law firms and small and growing businesses. The team includes certified solutions architects across AWS, Microsoft Azure and Google Cloud. Phone: 786-354-2136. Email: support@cloudcoreusa.com.
 
 ## Pages
 
@@ -13,7 +13,7 @@
 
 - Help desk support
 - Workstation management (monitoring, anti-virus/anti-malware, security updates)
-- Servers and cloud hosting
+- Servers and cloud solutions on AWS, Microsoft Azure and Google Cloud
 - Network and low-voltage cabling
 - Email and collaboration (Microsoft 365, Google Workspace, Exchange)
 - Phones and mobile device management
