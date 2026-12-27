@@ -69,17 +69,17 @@
         <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-triangle-alert"></use></svg>
         <div>
           <h2>Check the recipient before you send</h2>
-          <p>Your bank must show <strong><span class="todo">[TODO: exact recipient name]</span></strong>. If it shows anything else, do not send the payment; call <a href="tel:+17863542136">786-354-2136</a>. CloudCore will never ask you to pay with gift cards or cryptocurrency. Zelle payments usually can't be reversed.</p>
+          <p>CloudCore receives Zelle payments under the name <strong>Yosmar Hernandez</strong>. Your bank may show only the first name. If it shows a different name, do not send the payment; call <a href="tel:+17863542136">786-354-2136</a>. CloudCore will never ask you to pay with gift cards or cryptocurrency. Zelle payments usually can't be reversed.</p>
         </div>
       </div>
 
       <div class="pay-card">
         <figure class="pay-qr" data-qr>
-          <img src="/assets/img/zelle-qr.png" width="240" height="240" alt="Zelle QR code for paying CloudCore">
+          <img src="/assets/img/zelle-qr.png" width="240" height="240" decoding="async" alt="Zelle QR code for paying CloudCore">
           <figcaption>Scan from the Zelle screen in your banking app</figcaption>
         </figure>
         <p class="pay-label">Or send with Zelle to</p>
-        <p class="pay-id"><span class="todo">[TODO: Zelle email or phone]</span> </p>
+        <p class="pay-id"><strong id="zelle-id">786-354-2136</strong> <button class="btn btn-outline" type="button" data-copy="zelle-id">Copy</button></p>
         <p class="sr-only" role="status" data-copy-status></p>
       </div>
 
