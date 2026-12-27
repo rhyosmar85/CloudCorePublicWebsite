@@ -34,6 +34,25 @@
   var year = document.querySelectorAll("[data-year]");
   for (var i = 0; i < year.length; i++) year[i].textContent = String(new Date().getFullYear());
 
+  /* ---- Payment page ---- */
+  var qr = document.querySelector("[data-qr] img");
+  if (qr) {
+    var hideQr = function () { qr.closest("[data-qr]").hidden = true; };
+    if (qr.complete && !qr.naturalWidth) hideQr();
+    else qr.addEventListener("error", hideQr);
+  }
+  var copyBtn = document.querySelector("[data-copy]");
+  if (copyBtn && navigator.clipboard) {
+    copyBtn.addEventListener("click", function () {
+      var text = document.getElementById(copyBtn.getAttribute("data-copy")).textContent.trim();
+      var note = document.querySelector("[data-copy-status]");
+      navigator.clipboard.writeText(text).then(function () {
+        copyBtn.textContent = "Copied";
+        note.textContent = "Copied to clipboard";
+      }, function () { note.textContent = "Copy failed. Select the text and copy it."; });
+    });
+  }
+
   /* ---- Contact form ---- */
   var form = document.getElementById("contact-form");
   if (!form) return;
